@@ -1,0 +1,77 @@
+/* Container styling */
+.app {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
+
+/* Table styling */
+.notification-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.notification-table th {
+  background-color: #444;
+  color: white;
+  text-align: left;
+  padding: 15px;
+  font-weight: 600;
+}
+
+.notification-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+/* Priority Row Highlighting */
+
+/* High Priority: Placement (Blue/Purple) */
+.row-placement {
+  background-color: #f0f7ff;
+  border-left: 6px solid #007bff;
+}
+
+/* Medium Priority: Result (Green) */
+.row-result {
+  background-color: #f6fff6;
+  border-left: 6px solid #28a745;
+}
+
+/* Low Priority: Event (Yellow/Orange) */
+.row-event {
+  background-color: #fffdf0;
+  border-left: 6px solid #ffc107;
+}
+
+/* Cell specific styling */
+.type-cell {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+/* Hover effect */
+.notification-table tr:hover {
+  filter: brightness(0.95);
+  transition: 0.2s;
+}
